@@ -1,4 +1,4 @@
-# AI Assistant Node server example
+# AI Assistant Node-Express server example
 
 ## Setup
 
