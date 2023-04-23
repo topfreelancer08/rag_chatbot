@@ -1,4 +1,4 @@
-import {CompletionsHandlers, ImagesConfig, KeyVerificationHandlers, ServiceIO, StreamHandlers} from '../serviceIO';
+import {CompletionsHandlers, FileServiceIO, KeyVerificationHandlers, ServiceIO, StreamHandlers} from '../serviceIO';
 import {RemarkableConfig} from '../../views/chat/messages/remarkable/remarkableConfig';
 import {ValidateMessageBeforeSending} from '../../types/validateMessageBeforeSending';
 import {RequestHeaderUtils} from '../../utils/HTTP/RequestHeaderUtils';
@@ -23,6 +23,7 @@ export class OpenAIImagesIO implements ServiceIO {
   private static readonly IMAGE_VARIATIONS_URL = 'https://api.openai.com/v1/images/variations';
   private static readonly IMAGE_EDIT_URL = 'https://api.openai.com/v1/images/edits';
 
+  // TO-DO mention in documentation that this can be removed by inserting <div></div> in slot
   introPanelMarkUp = `
     <div style="width: 100%; text-align: center; margin-left: -10px"><b>OpenAI Images</b></div>
     <p><b>Insert text</b> to generate an image.</p>
@@ -34,10 +35,10 @@ export class OpenAIImagesIO implements ServiceIO {
   url = ''; // set dynamically
   canSendMessage: ValidateMessageBeforeSending = OpenAIImagesIO.canSendMessage;
   permittedErrorPrefixes = new Set('Invalid input image');
-  images: ImagesConfig = {
+  images: FileServiceIO = {
     files: {acceptedFormats: '.png', maxNumberOfFiles: 2, dragAndDrop: {acceptedFileNamePostfixes: ['png']}},
   };
-  private readonly _maxCharLength: number = OpenAIUtils.IMAGES_MAX_CHAR_LENGTH;
+  private readonly _maxCharLength: number = OpenAIUtils.FILE_MAX_CHAR_LENGTH;
   requestSettings: RequestSettings = {};
   private readonly _raw_body: OpenAIImagesConfig = {};
   requestInterceptor: RequestInterceptor = (details) => details;
@@ -63,7 +64,7 @@ export class OpenAIImagesIO implements ServiceIO {
   }
 
   // prettier-ignore
-  private static processImagesConfig(_images: ImagesConfig, remarkable: Remarkable, files?: FileAttachments,
+  private static processImagesConfig(_images: FileServiceIO, remarkable: Remarkable, files?: FileAttachments,
       button?: GenericButton) {
     if (files && _images.files) {
       if (_images.files.infoModal) {
