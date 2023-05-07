@@ -62,7 +62,7 @@
             },
             {
               "kind": "field",
-              "name": "inputStyles",
+              "name": "textInputStyles",
               "type": {
                 "text": "InputStyles | undefined"
               }
@@ -4834,7 +4834,7 @@
               },
               "privacy": "public",
               "static": true,
-              "default": "'keyboard-input'"
+              "default": "'text-input'"
             },
             {
               "kind": "field",

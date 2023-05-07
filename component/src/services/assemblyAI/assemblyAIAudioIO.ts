@@ -33,6 +33,8 @@ export class AssemblyAIAudioIO implements ServiceIO {
     </p>`;
 
   url = ''; // set dynamically
+  isTextInputDisabled = true;
+  placeholderText = 'Upload an audio file';
   recordAudio?: RecordAudioFilesServiceConfig;
   canSendMessage: ValidateMessageBeforeSending = AssemblyAIAudioIO.canSendMessage;
   permittedErrorPrefixes = new Set('Invalid');

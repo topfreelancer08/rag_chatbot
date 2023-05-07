@@ -1,4 +1,4 @@
-#keyboard-input-container {
+#text-input-container {
   background-color: white;
   width: 100%;
   display: flex;
@@ -12,7 +12,7 @@
   position: relative;
 }
 
-#keyboard-input {
+#text-input {
   width: calc(100% - 2em);
   text-align: left;
   outline: none;
@@ -23,6 +23,11 @@
   overflow: hidden; */
 }
 
-.keyboard-input-placeholder {
+.text-input-disabled {
+  pointer-events: none;
+  user-select: none;
+}
+
+.text-input-placeholder {
   color: grey;
 }

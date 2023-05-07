@@ -1,4 +1,4 @@
-import {KeyboardInput} from './keyboardInput';
+import {TextInput} from './textInput';
 
 export class FocusUtils {
   public static focusEndOfInput(inputElement: HTMLElement) {
@@ -11,7 +11,7 @@ export class FocusUtils {
   }
 
   public static focusFromParentElement(parentElement: HTMLElement) {
-    const inputElement = parentElement.querySelector(`#${KeyboardInput.KEYBOARD_INPUT_ID}`) as HTMLElement;
+    const inputElement = parentElement.querySelector(`#${TextInput.TEXT_INPUT_ID}`) as HTMLElement;
     FocusUtils.focusEndOfInput(inputElement);
   }
 }
