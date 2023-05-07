@@ -1,7 +1,7 @@
 import {ErrorMessages} from '../../../utils/errorMessages/errorMessages';
+import {CohereCompletionsResult} from '../../../types/cohereResult';
 import {RequestSettings} from '../../../types/requestSettings';
 import {HTTPRequest} from '../../../utils/HTTP/HTTPRequest';
-import {CohereResult} from '../../../types/cohereResult';
 import {GenericObject} from '../../../types/object';
 
 export class CohereUtils {
@@ -24,7 +24,7 @@ export class CohereUtils {
   // prettier-ignore
   private static handleVerificationResult(result: object, key: string,
       onSuccess: (key: string) => void, onFail: (message: string) => void) {
-    const cohereResult = result as CohereResult;
+    const cohereResult = result as CohereCompletionsResult;
     // if the token is valid - it will simply error out that the prompt is wrong
     if (cohereResult.message === 'invalid request: prompt must be at least 1 token long') {
       onSuccess(key);
