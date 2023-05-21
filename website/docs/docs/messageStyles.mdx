@@ -105,20 +105,17 @@ to display the file contents. <br />
 
 <h3>Files</h3>
 
-// WORK
-
 <ComponentContainer>
   <AiAssistantBrowser
     messageStyles={{
       image: {
         shared: {
-          bubble: {border: '5px solid yellow'},
-          media: {borderRadius: '25px'},
+          media: {borderRadius: '0px'},
         },
       },
       audio: {
         shared: {
-          bubble: {border: '1px solid green'},
+          media: {borderRadius: '30px', border: '1px solid #8c8c8c', backgroundColor: 'red'},
         },
       },
       file: {
@@ -128,9 +125,9 @@ to display the file contents. <br />
       },
     }}
     initialMessages={[
-      {file: {url: '/img/city.jpeg', type: 'image'}, role: 'user'},
-      {file: {url: '/audio/cantinaBand.wav', type: 'audio'}, role: 'ai'},
-      {file: {url: '/text/text.txt', type: 'file'}, role: 'user'},
+      {file: {src: '/img/city.jpeg', type: 'image'}, role: 'user'},
+      {file: {src: '/audio/cantinaBand.wav', type: 'audio'}, role: 'ai'},
+      {file: {src: '/text/text.txt', type: 'file'}, role: 'user'},
     ]}
     service={{custom: {demo: true}}}
   ></AiAssistantBrowser>
@@ -138,6 +135,10 @@ to display the file contents. <br />
 
 :::info
 The _"audio"_ media player is controlled by the browser and and its styling may not be overwritable by the `media` property.
+:::
+
+:::tip
+In the Safari browser, the _"audio"_ media player can be expanded by setting the `width` property in `media` to _200px_ or higher.
 :::
 
 <LineBreak></LineBreak>
@@ -152,7 +153,7 @@ The _"audio"_ media player is controlled by the browser and and its styling may 
       },
     }}
     introMessage={`Hi I'm an AiAssistant, ask me anything!`}
-    containerStyle={{height: '240px', borderRadius: '5px', overflow: 'hidden'}}
+    containerStyle={{height: '140px', borderRadius: '5px', overflow: 'hidden'}}
     service={{custom: {demo: true}}}
   ></AiAssistantBrowser>
 </ComponentContainer>
@@ -164,12 +165,12 @@ The _"audio"_ media player is controlled by the browser and and its styling may 
 <ComponentContainer>
   <AiAssistantBrowser
     messageStyles={{
-      intro: {
-        bubble: {backgroundColor: '#475cc7', color: 'white', fontSize: '16px'},
+      loading: {
+        bubble: {backgroundColor: '#3793ff', fontSize: '20px', color: 'white'},
       },
     }}
-    containerStyle={{height: '240px', borderRadius: '5px', overflow: 'hidden'}}
-    service={{custom: {demo: true}}}
+    containerStyle={{height: '140px', borderRadius: '5px', overflow: 'hidden'}}
+    service={{custom: {demo: {displayLoadingBubble: true}}}}
   ></AiAssistantBrowser>
 </ComponentContainer>
 
@@ -184,8 +185,8 @@ The _"audio"_ media player is controlled by the browser and and its styling may 
         bubble: {backgroundColor: '#f98e00', color: 'white', fontSize: '15px'},
       },
     }}
-    containerStyle={{height: '240px', borderRadius: '5px', overflow: 'hidden'}}
-    service={{custom: {demo: {displayErrors: true}}}}
+    containerStyle={{height: '140px', borderRadius: '5px', overflow: 'hidden'}}
+    service={{custom: {demo: {displayErrors: {service: true}}}}}
   ></AiAssistantBrowser>
 </ComponentContainer>
 
