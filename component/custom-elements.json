@@ -1098,7 +1098,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -1487,7 +1487,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "Body"
               },
@@ -1514,7 +1514,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -1920,7 +1920,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "Body"
               },
@@ -1933,7 +1933,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -2339,7 +2339,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "Body"
               },
@@ -2352,7 +2352,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -2965,7 +2965,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "_",
@@ -3321,7 +3321,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "_",
@@ -3443,7 +3443,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -3849,7 +3849,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "RawBody"
               },
@@ -3876,7 +3876,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -4276,7 +4276,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "AzureTextToSpeechConfig"
               },
@@ -4303,7 +4303,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -4731,7 +4731,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -5067,7 +5067,7 @@
           "members": [
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "any"
               },
@@ -5144,7 +5144,7 @@
             },
             {
               "kind": "field",
-              "name": "_total_messages_max_char_length",
+              "name": "totalMessagesMaxCharLength",
               "type": {
                 "text": "number | undefined"
               },
@@ -5152,7 +5152,7 @@
             },
             {
               "kind": "field",
-              "name": "_max_messages",
+              "name": "maxMessages",
               "type": {
                 "text": "number | undefined"
               },
@@ -5352,7 +5352,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -5518,7 +5518,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -5645,7 +5645,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -6016,7 +6016,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -6143,7 +6143,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -6432,7 +6432,7 @@
           "members": [
             {
               "kind": "field",
-              "name": "_total_messages_max_char_length",
+              "name": "totalMessagesMaxCharLength",
               "type": {
                 "text": "number | undefined"
               },
@@ -6440,7 +6440,7 @@
             },
             {
               "kind": "field",
-              "name": "_max_messages",
+              "name": "maxMessages",
               "type": {
                 "text": "number | undefined"
               },
@@ -6571,7 +6571,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -6584,7 +6584,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -6973,7 +6973,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -7100,7 +7100,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -7482,7 +7482,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -7524,7 +7524,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -7911,7 +7911,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -7945,7 +7945,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -8359,7 +8359,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -8486,7 +8486,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -8898,7 +8898,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -8911,7 +8911,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -9331,7 +9331,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -9373,7 +9373,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -9793,7 +9793,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -9835,7 +9835,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -10255,7 +10255,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "T"
               },
@@ -10297,7 +10297,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -10709,7 +10709,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "OpenAIAudio & {response_format?: 'json'}"
               },
@@ -10820,7 +10820,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -11213,7 +11213,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "OpenAIConverseBodyInternal"
               },
@@ -11229,7 +11229,7 @@
             },
             {
               "kind": "field",
-              "name": "_total_messages_max_char_length",
+              "name": "totalMessagesMaxCharLength",
               "type": {
                 "text": "number | undefined"
               },
@@ -11237,7 +11237,7 @@
             },
             {
               "kind": "field",
-              "name": "_max_messages",
+              "name": "maxMessages",
               "type": {
                 "text": "number | undefined"
               },
@@ -11296,7 +11296,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -11696,7 +11696,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "OpenAIConverseBodyInternal"
               },
@@ -11723,7 +11723,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -12145,7 +12145,7 @@
             },
             {
               "kind": "field",
-              "name": "_raw_body",
+              "name": "raw_body",
               "type": {
                 "text": "OpenAIImages"
               },
@@ -12261,7 +12261,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "messages",
@@ -12832,7 +12832,7 @@
             },
             {
               "kind": "method",
-              "name": "callApi",
+              "name": "callServiceAPI",
               "parameters": [
                 {
                   "name": "_",
