@@ -1487,7 +1487,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "Body"
               },
@@ -1920,7 +1920,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "Body"
               },
@@ -2339,7 +2339,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "Body"
               },
@@ -3849,7 +3849,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "RawBody"
               },
@@ -4276,7 +4276,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "AzureTextToSpeechConfig"
               },
@@ -5067,7 +5067,7 @@
           "members": [
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "any"
               },
@@ -5645,7 +5645,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -6143,7 +6143,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -6571,7 +6571,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -7100,7 +7100,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -7482,7 +7482,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -7911,7 +7911,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -8486,7 +8486,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -8898,7 +8898,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -9331,7 +9331,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -9793,7 +9793,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -10255,7 +10255,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "T"
               },
@@ -10709,7 +10709,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "OpenAIAudio & {response_format?: 'json'}"
               },
@@ -11213,7 +11213,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "OpenAIConverseBodyInternal"
               },
@@ -11696,7 +11696,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "OpenAIConverseBodyInternal"
               },
@@ -12145,7 +12145,7 @@
             },
             {
               "kind": "field",
-              "name": "raw_body",
+              "name": "rawBody",
               "type": {
                 "text": "OpenAIImages"
               },
