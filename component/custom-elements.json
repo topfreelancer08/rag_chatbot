@@ -4,7 +4,7 @@
   "modules": [
     {
       "kind": "javascript-module",
-      "path": "src/aiAssistant.ts",
+      "path": "src/deepChat.ts",
       "declarations": [
         {
           "kind": "class",
@@ -324,7 +324,7 @@
             "name": "InternalHTML",
             "module": "/src/utils/webComponent/internalHTML"
           },
-          "tagName": "ai-assistant",
+          "tagName": "deep-chat",
           "customElement": true
         }
       ],
@@ -334,15 +334,15 @@
           "name": "AiAssistant",
           "declaration": {
             "name": "AiAssistant",
-            "module": "src/aiAssistant.ts"
+            "module": "src/deepChat.ts"
           }
         },
         {
           "kind": "custom-element-definition",
-          "name": "ai-assistant",
+          "name": "deep-chat",
           "declaration": {
             "name": "AiAssistant",
-            "module": "src/aiAssistant.ts"
+            "module": "src/deepChat.ts"
           }
         }
       ]
@@ -710,7 +710,7 @@
               },
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
@@ -729,7 +729,7 @@
               },
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
@@ -13074,7 +13074,7 @@
               "static": true,
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
@@ -13101,7 +13101,7 @@
               "static": true,
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
@@ -14053,7 +14053,7 @@
               "static": true,
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "InternalHTML"
                   }
@@ -14067,7 +14067,7 @@
               "static": true,
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "InternalHTML"
                   }
@@ -14138,7 +14138,7 @@
               },
               "privacy": "public",
               "static": true,
-              "default": "'ai-assistant-demo'"
+              "default": "'deep-chat-demo'"
             },
             {
               "kind": "field",
@@ -15713,7 +15713,7 @@
               "privacy": "private",
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
@@ -21157,7 +21157,7 @@
               "privacy": "private",
               "parameters": [
                 {
-                  "name": "aiAssistant",
+                  "name": "deepChat",
                   "type": {
                     "text": "AiAssistant"
                   }
