@@ -22,7 +22,7 @@
               "kind": "field",
               "name": "request",
               "type": {
-                "text": "RequestSettings | undefined"
+                "text": "Request | undefined"
               }
             },
             {
@@ -57,7 +57,7 @@
               "kind": "field",
               "name": "speechToTextInput",
               "type": {
-                "text": "Microphone | undefined"
+                "text": "true | MicrophoneStyles | undefined"
               }
             },
             {
@@ -167,7 +167,7 @@
             },
             {
               "kind": "field",
-              "name": "microphoneAudio",
+              "name": "microphone",
               "type": {
                 "text": "boolean | MicrophoneFilesServiceConfig | undefined"
               }
@@ -406,54 +406,6 @@
           "declaration": {
             "name": "DeepChat",
             "module": "src/deepChat.ts"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/services/serviceIO.ts",
-      "declarations": [],
-      "exports": []
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/services/serviceIOFactory.ts",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "",
-          "name": "ServiceIOFactory",
-          "members": [
-            {
-              "kind": "method",
-              "name": "create",
-              "privacy": "public",
-              "static": true,
-              "return": {
-                "type": {
-                  "text": "ServiceIO"
-                }
-              },
-              "parameters": [
-                {
-                  "name": "deepChat",
-                  "type": {
-                    "text": "DeepChat"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "ServiceIOFactory",
-          "declaration": {
-            "name": "ServiceIOFactory",
-            "module": "src/services/serviceIOFactory.ts"
           }
         }
       ]
@@ -796,6 +748,54 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/services/serviceIO.ts",
+      "declarations": [],
+      "exports": []
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/services/serviceIOFactory.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "ServiceIOFactory",
+          "members": [
+            {
+              "kind": "method",
+              "name": "create",
+              "privacy": "public",
+              "static": true,
+              "return": {
+                "type": {
+                  "text": "ServiceIO"
+                }
+              },
+              "parameters": [
+                {
+                  "name": "deepChat",
+                  "type": {
+                    "text": "DeepChat"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "ServiceIOFactory",
+          "declaration": {
+            "name": "ServiceIOFactory",
+            "module": "src/services/serviceIOFactory.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/types/APIKey.ts",
       "declarations": [],
       "exports": []
@@ -1006,7 +1006,7 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/types/requestSettings.ts",
+      "path": "src/types/request.ts",
       "declarations": [],
       "exports": []
     },
@@ -1216,6 +1216,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -1295,7 +1302,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -1353,7 +1360,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -1741,7 +1748,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -1799,7 +1806,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -1841,6 +1848,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -2270,7 +2284,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -2328,7 +2342,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -2370,6 +2384,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -2839,6 +2860,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -2954,7 +2982,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -3012,7 +3040,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -3513,7 +3541,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -3571,7 +3599,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -3613,6 +3641,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -4094,7 +4129,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -4152,7 +4187,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -4194,6 +4229,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -4630,7 +4672,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -4688,7 +4730,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -4730,6 +4772,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -5159,7 +5208,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -5217,7 +5266,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -5259,6 +5308,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -5742,7 +5798,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -5800,7 +5856,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -5842,6 +5898,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -6304,7 +6367,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -6362,7 +6425,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -6404,6 +6467,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -6812,6 +6882,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -6962,7 +7039,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -7020,7 +7097,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -7470,6 +7547,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -7620,7 +7704,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -7678,7 +7762,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -8231,7 +8315,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -8289,7 +8373,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -8331,6 +8415,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -8714,6 +8805,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -8864,7 +8962,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -8922,7 +9020,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -9477,7 +9575,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -9535,7 +9633,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -9577,6 +9675,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -10041,7 +10146,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -10099,7 +10204,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -10141,6 +10246,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -10570,6 +10682,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -10720,7 +10839,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -10778,7 +10897,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -11334,7 +11453,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -11392,7 +11511,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -11434,6 +11553,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -11939,7 +12065,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -11997,7 +12123,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -12039,6 +12165,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -12544,7 +12677,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -12602,7 +12735,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -12644,6 +12777,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -13149,7 +13289,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -13207,7 +13347,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -13249,6 +13389,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -13793,6 +13940,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -13872,7 +14026,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -13930,7 +14084,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -14444,7 +14598,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -14502,7 +14656,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -14544,6 +14698,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -15023,7 +15184,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -15081,7 +15242,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -15123,6 +15284,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -15652,6 +15820,13 @@
                   "type": {
                     "text": "string"
                   }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
+                  }
                 }
               ],
               "type": {
@@ -15731,7 +15906,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ],
@@ -15789,7 +15964,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -16111,7 +16286,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}"
             },
@@ -16199,6 +16374,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ]
@@ -16473,7 +16655,7 @@
                   "name": "requestSettings",
                   "optional": true,
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 }
               ]
@@ -16523,7 +16705,7 @@
               "kind": "field",
               "name": "requestSettings",
               "type": {
-                "text": "RequestSettings"
+                "text": "Request"
               },
               "default": "{}",
               "inheritedFrom": {
@@ -16565,6 +16747,13 @@
                   "name": "text",
                   "type": {
                     "text": "string"
+                  }
+                },
+                {
+                  "name": "files",
+                  "optional": true,
+                  "type": {
+                    "text": "File[]"
                   }
                 }
               ],
@@ -16967,7 +17156,7 @@
                 {
                   "name": "requestSettings",
                   "type": {
-                    "text": "RequestSettings"
+                    "text": "Request"
                   }
                 },
                 {
@@ -17038,7 +17227,7 @@
                 {
                   "name": "microphone",
                   "type": {
-                    "text": "DeepChat['microphoneAudio']"
+                    "text": "DeepChat['microphone']"
                   }
                 },
                 {
@@ -18064,7 +18253,7 @@
                 {
                   "name": "requestSettings",
                   "type": {
-                    "text": "RequestSettings | undefined"
+                    "text": "Request | undefined"
                   }
                 },
                 {
@@ -19542,6 +19731,194 @@
     },
     {
       "kind": "javascript-module",
+      "path": "src/services/openAI/utils/openAIConverseBaseBody.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "OpenAIConverseBaseBody",
+          "members": [
+            {
+              "kind": "field",
+              "name": "GPT_COMPLETIONS_DAVINCI_MODEL",
+              "type": {
+                "text": "string"
+              },
+              "privacy": "public",
+              "static": true,
+              "default": "'text-davinci-003'"
+            },
+            {
+              "kind": "field",
+              "name": "GPT_CHAT_TURBO_MODEL",
+              "type": {
+                "text": "string"
+              },
+              "privacy": "public",
+              "static": true,
+              "default": "'gpt-3.5-turbo'"
+            },
+            {
+              "kind": "method",
+              "name": "generateDefaultBody",
+              "privacy": "private",
+              "static": true,
+              "return": {
+                "type": {
+                  "text": "OpenAIConverseBodyInternal"
+                }
+              },
+              "parameters": [
+                {
+                  "name": "modelName",
+                  "type": {
+                    "text": "ModelName"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "build",
+              "privacy": "public",
+              "static": true,
+              "return": {
+                "type": {
+                  "text": "OpenAIConverseBodyInternal"
+                }
+              },
+              "parameters": [
+                {
+                  "name": "modelName",
+                  "type": {
+                    "text": "ModelName"
+                  }
+                },
+                {
+                  "name": "clientConfig",
+                  "optional": true,
+                  "type": {
+                    "text": "ClientConfig"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "OpenAIConverseBaseBody",
+          "declaration": {
+            "name": "OpenAIConverseBaseBody",
+            "module": "src/services/openAI/utils/openAIConverseBaseBody.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/services/openAI/utils/openAIUtils.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "OpenAIUtils",
+          "members": [
+            {
+              "kind": "field",
+              "name": "CONVERSE_MAX_CHAR_LENGTH",
+              "type": {
+                "text": "number"
+              },
+              "privacy": "public",
+              "static": true,
+              "default": "13352"
+            },
+            {
+              "kind": "field",
+              "name": "FILE_MAX_CHAR_LENGTH",
+              "type": {
+                "text": "number"
+              },
+              "privacy": "public",
+              "static": true,
+              "default": "1000"
+            },
+            {
+              "kind": "method",
+              "name": "buildHeaders",
+              "privacy": "public",
+              "static": true,
+              "parameters": [
+                {
+                  "name": "key",
+                  "type": {
+                    "text": "string"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "handleVerificationResult",
+              "privacy": "private",
+              "static": true,
+              "parameters": [
+                {
+                  "name": "result",
+                  "type": {
+                    "text": "object"
+                  }
+                },
+                {
+                  "name": "key",
+                  "type": {
+                    "text": "string"
+                  }
+                },
+                {
+                  "name": "onSuccess",
+                  "type": {
+                    "text": "(key: string) => void"
+                  }
+                },
+                {
+                  "name": "onFail",
+                  "type": {
+                    "text": "(message: string) => void"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "buildKeyVerificationDetails",
+              "privacy": "public",
+              "static": true,
+              "return": {
+                "type": {
+                  "text": "KeyVerificationDetails"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "OpenAIUtils",
+          "declaration": {
+            "name": "OpenAIUtils",
+            "module": "src/services/openAI/utils/openAIUtils.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "src/views/chat/input/input.ts",
       "declarations": [
         {
@@ -19800,194 +20177,6 @@
           "declaration": {
             "name": "IntroPanel",
             "module": "src/views/chat/introPanel/introPanel.ts"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/services/openAI/utils/openAIConverseBaseBody.ts",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "",
-          "name": "OpenAIConverseBaseBody",
-          "members": [
-            {
-              "kind": "field",
-              "name": "GPT_COMPLETIONS_DAVINCI_MODEL",
-              "type": {
-                "text": "string"
-              },
-              "privacy": "public",
-              "static": true,
-              "default": "'text-davinci-003'"
-            },
-            {
-              "kind": "field",
-              "name": "GPT_CHAT_TURBO_MODEL",
-              "type": {
-                "text": "string"
-              },
-              "privacy": "public",
-              "static": true,
-              "default": "'gpt-3.5-turbo'"
-            },
-            {
-              "kind": "method",
-              "name": "generateDefaultBody",
-              "privacy": "private",
-              "static": true,
-              "return": {
-                "type": {
-                  "text": "OpenAIConverseBodyInternal"
-                }
-              },
-              "parameters": [
-                {
-                  "name": "modelName",
-                  "type": {
-                    "text": "ModelName"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "build",
-              "privacy": "public",
-              "static": true,
-              "return": {
-                "type": {
-                  "text": "OpenAIConverseBodyInternal"
-                }
-              },
-              "parameters": [
-                {
-                  "name": "modelName",
-                  "type": {
-                    "text": "ModelName"
-                  }
-                },
-                {
-                  "name": "clientConfig",
-                  "optional": true,
-                  "type": {
-                    "text": "ClientConfig"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "OpenAIConverseBaseBody",
-          "declaration": {
-            "name": "OpenAIConverseBaseBody",
-            "module": "src/services/openAI/utils/openAIConverseBaseBody.ts"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/services/openAI/utils/openAIUtils.ts",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "",
-          "name": "OpenAIUtils",
-          "members": [
-            {
-              "kind": "field",
-              "name": "CONVERSE_MAX_CHAR_LENGTH",
-              "type": {
-                "text": "number"
-              },
-              "privacy": "public",
-              "static": true,
-              "default": "13352"
-            },
-            {
-              "kind": "field",
-              "name": "FILE_MAX_CHAR_LENGTH",
-              "type": {
-                "text": "number"
-              },
-              "privacy": "public",
-              "static": true,
-              "default": "1000"
-            },
-            {
-              "kind": "method",
-              "name": "buildHeaders",
-              "privacy": "public",
-              "static": true,
-              "parameters": [
-                {
-                  "name": "key",
-                  "type": {
-                    "text": "string"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "handleVerificationResult",
-              "privacy": "private",
-              "static": true,
-              "parameters": [
-                {
-                  "name": "result",
-                  "type": {
-                    "text": "object"
-                  }
-                },
-                {
-                  "name": "key",
-                  "type": {
-                    "text": "string"
-                  }
-                },
-                {
-                  "name": "onSuccess",
-                  "type": {
-                    "text": "(key: string) => void"
-                  }
-                },
-                {
-                  "name": "onFail",
-                  "type": {
-                    "text": "(message: string) => void"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "buildKeyVerificationDetails",
-              "privacy": "public",
-              "static": true,
-              "return": {
-                "type": {
-                  "text": "KeyVerificationDetails"
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "OpenAIUtils",
-          "declaration": {
-            "name": "OpenAIUtils",
-            "module": "src/services/openAI/utils/openAIUtils.ts"
           }
         }
       ]
@@ -21945,173 +22134,6 @@
     },
     {
       "kind": "javascript-module",
-      "path": "src/views/chat/input/fileAttachments/fileAttachments.ts",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "",
-          "name": "FileAttachments",
-          "members": [
-            {
-              "kind": "field",
-              "name": "_fileAttachmentsTypes",
-              "type": {
-                "text": "FileAttachmentsType[]"
-              },
-              "privacy": "private",
-              "default": "[]"
-            },
-            {
-              "kind": "field",
-              "name": "elementRef",
-              "type": {
-                "text": "HTMLElement"
-              }
-            },
-            {
-              "kind": "method",
-              "name": "addType",
-              "parameters": [
-                {
-                  "name": "files",
-                  "type": {
-                    "text": "FileAttachmentsT"
-                  }
-                },
-                {
-                  "name": "type",
-                  "type": {
-                    "text": "keyof ServiceFileTypes"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "createAttachmentContainer",
-              "privacy": "private"
-            },
-            {
-              "kind": "method",
-              "name": "toggleContainerDisplay",
-              "privacy": "private",
-              "parameters": [
-                {
-                  "name": "display",
-                  "type": {
-                    "text": "boolean"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "getAllFileData"
-            },
-            {
-              "kind": "method",
-              "name": "completePlaceholders"
-            },
-            {
-              "kind": "method",
-              "name": "addFilesToType",
-              "privacy": "public",
-              "static": true,
-              "parameters": [
-                {
-                  "name": "files",
-                  "type": {
-                    "text": "File[]"
-                  }
-                },
-                {
-                  "name": "fileAttachmentTypes",
-                  "type": {
-                    "text": "FileAttachmentsType[]"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "addFilesToAnyType",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "files",
-                  "type": {
-                    "text": "File[]"
-                  }
-                }
-              ]
-            },
-            {
-              "kind": "method",
-              "name": "removeAllFiles"
-            },
-            {
-              "kind": "method",
-              "name": "getNumberOfTypes"
-            }
-          ]
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "FileAttachments",
-          "declaration": {
-            "name": "FileAttachments",
-            "module": "src/views/chat/input/fileAttachments/fileAttachments.ts"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
-      "path": "src/views/chat/input/fileAttachments/newFileName.ts",
-      "declarations": [
-        {
-          "kind": "class",
-          "description": "",
-          "name": "NewFileName",
-          "members": [
-            {
-              "kind": "method",
-              "name": "getFileName",
-              "privacy": "public",
-              "static": true,
-              "parameters": [
-                {
-                  "name": "prefix",
-                  "type": {
-                    "text": "string"
-                  }
-                },
-                {
-                  "name": "extension",
-                  "type": {
-                    "text": "string"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "exports": [
-        {
-          "kind": "js",
-          "name": "NewFileName",
-          "declaration": {
-            "name": "NewFileName",
-            "module": "src/views/chat/input/fileAttachments/newFileName.ts"
-          }
-        }
-      ]
-    },
-    {
-      "kind": "javascript-module",
       "path": "src/views/chat/input/textInput/focusUtils.ts",
       "declarations": [
         {
@@ -22482,6 +22504,173 @@
           "declaration": {
             "name": "TextInputEl",
             "module": "src/views/chat/input/textInput/textInput.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/views/chat/input/fileAttachments/fileAttachments.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "FileAttachments",
+          "members": [
+            {
+              "kind": "field",
+              "name": "_fileAttachmentsTypes",
+              "type": {
+                "text": "FileAttachmentsType[]"
+              },
+              "privacy": "private",
+              "default": "[]"
+            },
+            {
+              "kind": "field",
+              "name": "elementRef",
+              "type": {
+                "text": "HTMLElement"
+              }
+            },
+            {
+              "kind": "method",
+              "name": "addType",
+              "parameters": [
+                {
+                  "name": "files",
+                  "type": {
+                    "text": "FileAttachmentsT"
+                  }
+                },
+                {
+                  "name": "type",
+                  "type": {
+                    "text": "keyof ServiceFileTypes"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "createAttachmentContainer",
+              "privacy": "private"
+            },
+            {
+              "kind": "method",
+              "name": "toggleContainerDisplay",
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "display",
+                  "type": {
+                    "text": "boolean"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "getAllFileData"
+            },
+            {
+              "kind": "method",
+              "name": "completePlaceholders"
+            },
+            {
+              "kind": "method",
+              "name": "addFilesToType",
+              "privacy": "public",
+              "static": true,
+              "parameters": [
+                {
+                  "name": "files",
+                  "type": {
+                    "text": "File[]"
+                  }
+                },
+                {
+                  "name": "fileAttachmentTypes",
+                  "type": {
+                    "text": "FileAttachmentsType[]"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "addFilesToAnyType",
+              "privacy": "public",
+              "parameters": [
+                {
+                  "name": "files",
+                  "type": {
+                    "text": "File[]"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "method",
+              "name": "removeAllFiles"
+            },
+            {
+              "kind": "method",
+              "name": "getNumberOfTypes"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "FileAttachments",
+          "declaration": {
+            "name": "FileAttachments",
+            "module": "src/views/chat/input/fileAttachments/fileAttachments.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/views/chat/input/fileAttachments/newFileName.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "NewFileName",
+          "members": [
+            {
+              "kind": "method",
+              "name": "getFileName",
+              "privacy": "public",
+              "static": true,
+              "parameters": [
+                {
+                  "name": "prefix",
+                  "type": {
+                    "text": "string"
+                  }
+                },
+                {
+                  "name": "extension",
+                  "type": {
+                    "text": "string"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "NewFileName",
+          "declaration": {
+            "name": "NewFileName",
+            "module": "src/views/chat/input/fileAttachments/newFileName.ts"
           }
         }
       ]
