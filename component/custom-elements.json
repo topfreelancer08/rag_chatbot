@@ -34,9 +34,9 @@
             },
             {
               "kind": "field",
-              "name": "requestBodyMessageLimits",
+              "name": "requestBodyLimits",
               "type": {
-                "text": "RequestBodyMessageLimits | undefined"
+                "text": "RequestBodyLimits | undefined"
               }
             },
             {
