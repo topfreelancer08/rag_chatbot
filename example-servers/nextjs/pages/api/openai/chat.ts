@@ -27,11 +27,11 @@ async function handler(req: NextRequest) {
     body: JSON.stringify(chatBody),
   });
 
-  const openAPIResult = (await result.json()) as OpenAIConverseResult;
-  if (openAPIResult.error) throw openAPIResult.error.message;
+  const openAIResult = (await result.json()) as OpenAIConverseResult;
+  if (openAIResult.error) throw openAIResult.error.message;
   // Sends response back to Deep Chat using the Result format:
   // https://deepchat.dev/docs/connect/#Result
-  return NextResponse.json({result: {text: openAPIResult.choices[0].message.content}});
+  return NextResponse.json({result: {text: openAIResult.choices[0].message.content}});
 }
 
 export default errorHandler(handler);

@@ -17,7 +17,7 @@ async function handler(req: NextRequest) {
   const reqFormData = await req.formData();
   const file = reqFormData.get('files') as Blob;
   const openAIFormData = new FormData();
-  openAIFormData.append(`image`, file, (file as File).name);
+  openAIFormData.append('image', file, (file as File).name);
 
   const result = await fetch('https://api.openai.com/v1/images/variations', {
     // Be careful not to overwrite Content-Type headers as the Boundary header will not be automatically set
@@ -25,11 +25,11 @@ async function handler(req: NextRequest) {
     method: 'POST',
     body: openAIFormData as unknown as string, // This gets rid of the type error for fetch
   });
-  const openAPIResult = (await result.json()) as OpenAIImageResult;
-  if (openAPIResult.error) throw openAPIResult.error.message;
+  const openAIResult = (await result.json()) as OpenAIImageResult;
+  if (openAIResult.error) throw openAIResult.error.message;
   // Sends response back to Deep Chat using the Result format:
   // https://deepchat.dev/docs/connect/#Result
-  return NextResponse.json({result: {files: [{type: 'image', src: openAPIResult.data[0].url}]}});
+  return NextResponse.json({result: {files: [{type: 'image', src: openAIResult.data[0].url}]}});
 }
 
 export default errorHandler(handler);
