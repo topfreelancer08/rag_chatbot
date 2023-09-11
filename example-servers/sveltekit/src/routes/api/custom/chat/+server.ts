@@ -1,5 +1,5 @@
 import type {DeepChatTextRequestBody} from '../../../types/deepChatTextRequestBody';
-import type {RequestHandler} from '../$types';
+import type {RequestHandler} from '@sveltejs/kit';
 
 export const config = {
   runtime: 'edge',
