@@ -14,7 +14,7 @@ async function handler(req: NextRequest) {
   const textRequestBody = (await req.json()) as DeepChatOpenAITextRequestBody;
   console.log(textRequestBody);
 
-  const generationBody = createChatBody(textRequestBody.messages);
+  const chatBody = createChatBody(textRequestBody.messages);
 
   const result = await fetch('https://api.cohere.ai/v1/chat', {
     headers: {
@@ -22,7 +22,7 @@ async function handler(req: NextRequest) {
       Authorization: `Bearer ${process.env.COHERE_API_KEY}`,
     },
     method: 'POST',
-    body: JSON.stringify(generationBody),
+    body: JSON.stringify(chatBody),
   });
 
   const cohereResult = (await result.json()) as CohereChatResult;
